@@ -33,3 +33,5 @@ Podfile.lock
 
 # SwiftPM
 .build
+config.bat
+node_modules
